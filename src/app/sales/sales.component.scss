@@ -1,0 +1,78 @@
+.table-wrapper {
+  width: 99%;
+  border: 1px solid #ccc;
+  margin-left: 0.5%;
+  height: 90vh;
+  border-radius: 12px;
+  box-sizing: border-box;
+  background: white;
+  overflow: hidden;
+    background-color: #ffffff !important;
+}
+
+th.mat-sort-header-sorted {
+  color: black;
+}
+.mat-row, 
+.mat-header-row {
+  min-height: 10px;   /* or whatever you want */
+}
+.mat-row, .mat-cell {
+  background-color: #ffffff !important;
+}
+.mat-table {
+  display: block !important;
+  width: 100%;
+    background: #ffffff !important;
+}
+.mat-header-row, .mat-header-cell {
+  background-color: #ffffff !important;
+  color: black;   /* optional */
+}
+.mat-row:hover {
+  background-color: #f9f9f9 !important;
+}
+
+/* Remove default gray stripes if using mat-table's sticky/row styling */
+.mat-table-sticky, 
+.mat-table .mat-row,
+.mat-table .mat-header-row {
+  background: #ffffff !important;
+}
+.example-container{
+    position: relative;
+    width: 100%;
+    border: 1px solid #ccc;
+    background: rgb(255, 220, 192);
+    height: 100vh;
+}
+.content2{
+ //margin-left: 16.5%;
+ border-left: 2.5px solid #982F6A;
+  border-radius: 0.25rem;
+  margin-bottom: 10px;
+}
+.content2 .titled{
+ margin-left: 1.5%;
+}
+.sideB1{
+      position: absolute;
+  right: 0;
+ }
+ .filter{
+   display: flex;
+   margin: 25px;
+  gap: 20px;
+ }
+.field {
+  display: flex;
+  flex-direction: column;
+  width: 200px;     /* set width you want */ 
+}
+.buttons{
+  display: flex;
+  margin-top: 20px;
+}
+.buttons button{
+  width: 80px;     /* set width you want */ 
+}

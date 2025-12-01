@@ -1,0 +1,85 @@
+<!--<p>sales works!</p>-->
+<div class="example-container">
+            <div class="content2">
+         <span class="titled" style="font-size: 15px;">Quotations</span> 
+         <span class="sideB1">
+        <button style="background-color: #FF1493;color: white;height: 30px;">Today</button>
+        <button  style="background-color: rgb(255, 220, 192);margin-left: 5px;height: 30px;">This Month</button>
+        <button style="background-color: rgb(255, 220, 192);margin-left: 5px;height: 30px;">This year</button>
+      </span>
+      <br />
+      <span class="titled" style="font-size: 13px;margin-left: 5px;">
+        <img src="/assets/image/home-icon.png" style="height:13px;width:15px;margin-right: 5px;" />Home
+      </span>
+      <span class="titlede" style="font-size: 13px;margin-left: 5px;">
+        <i class="fa fa-chevron-right" style="size: 13px;margin-right: 3px;"></i> Dashboard
+      </span>
+      <br />
+      <span> </span>
+    </div>
+    <div class="table-wrapper">
+      <div class="filter">
+          <div class="field">
+        <label>Category </label>
+        <input type="text" style="padding:7px" placeholder="Search..." />
+        </div>
+          <div class="field">
+        <label>Product </label>
+        <input type="text" style="padding:7px" placeholder="Search..." />
+        </div>
+        <div class="buttons">
+          <button >Submit</button>
+        </div>
+        </div>
+<table mat-table [dataSource]="dataSource" matSort (matSortChange)="announceSortChange($event)"
+       class="mat-elevation-z8">
+
+  <!-- Position Column -->
+  <ng-container matColumnDef="position">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by number">
+      No.
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.position}} </td>
+  </ng-container>
+
+  <!-- Name Column -->
+  <ng-container matColumnDef="name">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by name">
+      Name
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+  </ng-container>
+
+  <!-- Weight Column -->
+  <ng-container matColumnDef="weight">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by weight">
+      Weight
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.weight}} </td>
+  </ng-container>
+
+  <!-- Symbol Column -->
+  <ng-container matColumnDef="symbol">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by symbol">
+      Symbol
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.symbol}} </td>
+  </ng-container>
+  <ng-container matColumnDef="price">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by price">
+      Price
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.price}} </td>
+  </ng-container>
+  <ng-container matColumnDef="Total">
+    <th mat-header-cell *matHeaderCellDef mat-sort-header sortActionDescription="Sort by total">
+      Total
+    </th>
+    <td mat-cell *matCellDef="let element"> {{element.Total}} </td>
+  </ng-container>
+
+  <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+  <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+</table>
+</div>
+</div>

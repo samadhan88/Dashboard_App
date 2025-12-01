@@ -1,0 +1,35 @@
+.content{
+    display: flex;
+    align-items: center;
+    background-color: wheat;
+    padding: 4px 10px;
+    height: 35px;
+}
+.content .title{
+    font-size: 25px;
+    color: red;
+}
+.content .menuButton{
+    margin-left: 130px;
+}
+.content .icon-group {
+    display: flex;
+    gap: 5px;
+    margin-left: auto;
+    margin-right: 8px;
+    align-items: center;
+}
+.content .icon-group img {
+    height: 18px;
+    width: 18px;
+    vertical-align:middle;
+}
+.content .image-group img {
+    height: 35px;
+    width: 35px;
+    vertical-align:middle;
+    margin-right: 5px;
+}
+.content .email{
+    white-space: nowrap;
+}

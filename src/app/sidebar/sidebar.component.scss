@@ -1,0 +1,21 @@
+.custom-sidenav .form-group:nth-last-of-type(2) {
+    margin-bottom: 12px;
+}
+.custom-sidenav{
+    width: 16%;
+      min-width: 200px;
+    background: white;
+    background-color: white;
+    box-shadow: none !important;
+    position: relative;
+    //height: 100%;
+    height: 80vh;
+    float: left;
+    padding-top: 6px;
+    //box-sizing: border-box;
+}
+.form-group{
+    font-size: 15px;
+    padding: 10px;
+    padding-left: 10px;
+}

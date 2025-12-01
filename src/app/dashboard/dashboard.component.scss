@@ -1,0 +1,373 @@
+
+/* Default (Desktop) Styles */
+// .content{
+//     display: flex;
+//     align-items: center;
+//     background-color: wheat;
+//     padding: 4px 10px;
+//     height: 35px;
+// }
+// .content .title{
+//     font-size: 25px;
+//     color: red;
+// }
+// .content .menuButton{
+//     margin-left: 130px;
+// }
+// .content .icon-group {
+//     display: flex;
+//     gap: 5px;
+//     margin-left: auto;
+//     margin-right: 8px;
+//     align-items: center;
+// }
+// .content .icon-group img {
+//     height: 18px;
+//     width: 18px;
+//     vertical-align:middle;
+// }
+// .content .image-group img {
+//     height: 35px;
+//     width: 35px;
+//     vertical-align:middle;
+//     margin-right: 5px;
+// }
+// .content .email{
+//     white-space: nowrap;
+// }
+// .content1{
+//     margin-left: 17%;
+// }
+.form-group{
+    font-size: 15px;
+    padding: 10px;
+    padding-left: 10px;
+}
+// .custom-sidenav .form-group:nth-last-of-type(2) {
+//     margin-bottom: 12px;
+// }
+ .sideB1{
+      position: absolute;
+  right: 0;
+ }
+.mat-sidenav{
+    pointer-events: none;
+}
+.mat-sidenav-container{
+    pointer-events: auto;
+    box-shadow: none !important;
+}
+// .custom-sidenav{
+//     width: 16%;
+//       min-width: 200px;
+//     background: white;
+//     background-color: white;
+//     box-shadow: none !important;
+//     position: relative;
+//     //height: 100%;
+//     height: 87vh;
+//     float: left;
+//     padding-top: 6px;
+//     //box-sizing: border-box;
+// }
+.example-container{
+    position: relative;
+    width: 100%;
+    border: 1px solid #ccc;
+    background: rgb(255, 220, 192);
+    height: 90vh;
+}
+.dropdown-wrapper{
+    width: 50%;
+    height: fit-content;
+    position: relative;
+}
+.rounded-dropdown{
+    appearance: none;
+    width: 100%;
+    padding: 5px 35px 5px 15px;
+    height: 35px;
+    border-radius: 999px;
+    background-color: #fff;
+    font-size: 14px;
+    outline: none;
+    line-height: 1;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+.content2{
+ //margin-left: 16.5%;
+ border-left: 2.5px solid #982F6A;
+  border-radius: 0.25rem;
+  margin-bottom: 10px;
+}
+.content2 .titled{
+ margin-left: 1.5%;
+}
+.dropdown-icon{
+    position: absolute;
+    right: 12px;
+}
+#grid-layout-33{
+   // margin-left: 16.5%;
+   margin-left: 0.5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap:1em;
+    width: 33.5%;
+    position: absolute;
+}
+ #grid-layout-33 .element {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+#grid-layout-33 > div{
+    background-color: white;
+    padding: 0px;
+    text-align: left;
+    padding-left: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+#grid-layout-33 .fas, .far{
+    color: white;
+    font-size: 1px;
+}
+.div1{
+    position: relative; /* Enables absolute positioning inside */
+  padding-right: 30px; /* Gives space for the icon */
+  padding-top: 20px;   /* Optional: adjusts vertical spacing */
+  min-height: 50px; 
+}
+.imageIcon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  height: 20px;
+  width: 15px;
+}
+.div2{
+  position: relative; /* Enables absolute positioning inside */
+  padding-right: 30px; /* Gives space for the icon */
+  padding-top: 20px;
+min-height: 50px; 
+}
+#grid-layout-44{
+ margin-left: 35%;
+ height: 250px;
+     border-radius: 0.25rem;
+       box-sizing: border-box;
+       background: white;
+}
+.div3{
+    height: 34px;
+    font-size: 15px;
+}
+#grid-layout-55{
+ height: 265px;
+ //margin-left: 16.5%;
+ margin-left: 0.5%;
+     border-radius: 0.25rem;
+       box-sizing: border-box;
+       background: white;
+       width: 50%;
+       margin-top: 9.5px;
+       position: absolute;
+}
+.div4{
+    height: 29px;
+}
+#grid-layout-66{
+      display: flex;
+      flex-direction: column; /* stack elements vertically */
+      margin-left: 51%;
+      height: 265px;
+      justify-content: space-between;
+      margin-top: 9.5px; //border: 1px solid #982F6A;
+      border-radius: 0.25rem;
+      box-sizing: border-box;
+      background: white;
+      padding: 10px;
+}
+.top-row {
+  display: flex;
+  justify-content: space-between;
+}
+.bottom-row {
+    margin-left: 30%;
+  font-size: 10px; /* or 8px, or any small value you prefer */
+}
+  .sideB3 label {
+        display: inline-flex;
+        align-items: center;
+        margin: 4px;
+        font-family: sans-serif;
+        font-size: 9px;
+        cursor: default;
+    }
+  .sideB3 label::before {
+        content: "";
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background-color: #ccc; /* default color */
+    }
+     .sideB3 label:nth-of-type(1)::before {
+        background-color: #4CAF50; /* Received - Green */
+    }
+     .sideB3 label:nth-of-type(2)::before {
+        background-color: #FF9800; /* Partial - Orange */
+    }
+    .sideB3 label:nth-of-type(3)::before {
+        background-color: #2196F3; /* Pending - Blue */
+    }
+    .sideB3 label:nth-of-type(4)::before {
+        background-color: #9C27B0; /* Ordered - Purple */
+    }
+    .sideB3 label:nth-of-type(5)::before {
+        background-color: #F44336; /* Canceled - Red */
+    }
+
+/* Mobile and Tablet Breakpoints */
+
+/* Tablet Styles */
+@media (max-width: 768px) {
+    .example-container {
+    flex-direction: column;
+  }
+//   .custom-sidenav {
+//     width: 100%;
+//     height: auto;
+//     position: relative;
+//   }
+    // .content{
+    //     flex-direction: column;
+    //     align-items: flex-start;
+    //      flex-wrap: wrap;
+    // }
+    .content{
+        flex-wrap: wrap;      /* allow wrapping if needed */
+    }
+    .title{
+        font-size: 20px;
+    }
+    .menuButton{
+        margin-left: 10px;
+    }
+    .main-content {
+    width: 100%;
+  }
+    .content .menuButton{
+        margin-left: 0;
+    }
+    // #grid-layout-33 {
+    //     margin-left: 0;
+    //     width: 100%;
+    //     grid-template-columns: 1fr;
+    // }
+     #grid-layout-33,
+    #grid-layout-55 {
+        position: static;
+    }
+    // .content2 {
+    //     margin-left: 0;
+    //     margin-top: 20px;
+    // }
+    // #grid-layout-44, #grid-layout-55, #grid-layout-66 {
+    //     margin-left: 0;
+    //     width: 100%;
+    //     margin-top: 20px;
+    //     height: 100%;
+    // }
+    #grid-layout-33,
+    #grid-layout-44,
+    #grid-layout-55,
+    #grid-layout-66 {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    /* Add spacing between sections */
+    #grid-layout-44,
+    #grid-layout-55,
+    #grid-layout-66 {
+        margin-top: 20px;
+    }
+    .sideB1 {
+            justify-content: flex-start;
+        //padding-left: 0;
+    }
+    .sideB2, .sideB3 {
+        flex-direction: column;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+    // .content{
+    //     //padding: 8px 5px;
+    //     flex-direction: column;
+    //     align-items: flex-start;
+    //     height: auto;
+    // }
+    // .content .title{
+    //     font-size: 20px;
+    // }
+    // .content .menuButton{
+    //     margin-left: 0;
+    // }
+    // .content .icon-group {
+    //     flex-wrap: wrap;
+    //     justify-content: flex-start;
+    // }
+    // .content .icon-group img {
+    //     height: 15px;
+    //     width: 15px;
+    // }
+    .content{
+        flex-wrap: wrap;
+    }
+
+    .title{
+        font-size: 18px;
+    }
+
+    .icon-group img {
+        height: 15px;
+        width: 15px;
+    }
+    // #grid-layout-33 {
+    //     margin-left: 0;
+    //     width: 100%;
+    //     grid-template-columns: 1fr;
+    //     margin-top: 20px;
+    // }
+    #grid-layout-33 {
+        position: static;
+        margin-left: 0;
+        width: 100%;
+    }
+    .content2 {
+        //margin-left: 0;
+        //margin-top: 0px;
+        width: 100%;
+    }
+    .div1, .div2 {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    .top-row {
+        flex-direction: column;
+    }
+    .bottom-row {
+        font-size: 8px;
+        margin-left: 0;
+    }
+    .sideB3 label {
+        font-size: 8px;
+    }
+}
+
