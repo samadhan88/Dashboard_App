@@ -1,0 +1,13 @@
+.layout {
+  display: flex;
+  height: 80vh;
+}
+
+app-sidebar {
+  width: 200px;
+}
+
+.app-container{
+  flex: 1;
+  //padding: 10px;
+}
